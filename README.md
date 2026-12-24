@@ -32,4 +32,4 @@ To learn and implement fundamental Machine Learning concepts, Python programming
 
 ## Author
 
-**Himanshu**
+Himanshu
