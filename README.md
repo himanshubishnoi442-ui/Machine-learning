@@ -1,6 +1,6 @@
 # Machine Learning
 
-This repository contains my Machine Learning lab programs and practical implementations using Python.
+This repository contains my Machine Learning lab programs, practical implementations, and data analysis projects using Python.
 
 ## Technologies Used
 - Python
@@ -10,13 +10,26 @@ This repository contains my Machine Learning lab programs and practical implemen
 - Anaconda
 
 ## Project Contents
+
+### Jupyter Notebooks
 - `firstprog.ipynb`
 - `secondprog.ipynb`
 - `thirdprog.ipynb`
+- `fifthprog.ipynb`
+- `meansquareerror.ipynb`
+- `insurance.ipynb`
+- `pizza.ipynb`
+
+### Datasets
 - `student_data.csv`
+- `insurance.csv`
+- `multiregression.csv`
+- `pizza.csv`
 
 ## Purpose
-Learning and implementing fundamental concepts of Machine Learning and Data Analysis.
+
+To learn and implement fundamental Machine Learning concepts, Python programming, data analysis, and practical exercises using real-world datasets.
 
 ## Author
-Himanshu
+
+**Himanshu**
